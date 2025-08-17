@@ -1,0 +1,27 @@
+[0.583s] Invoking command in '/home/radwa/Bin_Picking_Cell_Control/ros_ws/src/pick_control': PYTHONPATH=/home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pick_control build --build-base /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build install --record /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/install.log --single-version-externally-managed install_data
+[0.801s] running egg_info
+[0.801s] writing ../../build/pick_control/pick_control.egg-info/PKG-INFO
+[0.802s] writing dependency_links to ../../build/pick_control/pick_control.egg-info/dependency_links.txt
+[0.802s] writing entry points to ../../build/pick_control/pick_control.egg-info/entry_points.txt
+[0.802s] writing requirements to ../../build/pick_control/pick_control.egg-info/requires.txt
+[0.802s] writing top-level names to ../../build/pick_control/pick_control.egg-info/top_level.txt
+[0.803s] reading manifest file '../../build/pick_control/pick_control.egg-info/SOURCES.txt'
+[0.804s] writing manifest file '../../build/pick_control/pick_control.egg-info/SOURCES.txt'
+[0.804s] running build
+[0.804s] running build_py
+[0.804s] copying pick_control/ebutton_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+[0.805s] running install
+[0.805s] running install_lib
+[0.806s] copying /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control/ebutton_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+[0.807s] byte-compiling /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control/ebutton_node.py to ebutton_node.cpython-310.pyc
+[0.807s] running install_data
+[0.808s] running install_egg_info
+[0.809s] removing '/home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control-0.0.0-py3.10.egg-info' (and everything under it)
+[0.809s] Copying ../../build/pick_control/pick_control.egg-info to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control-0.0.0-py3.10.egg-info
+[0.810s] running install_scripts
+[0.827s] Installing door_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+[0.827s] Installing ebutton_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+[0.828s] Installing scanner_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+[0.828s] Installing stacklight_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+[0.828s] writing list of installed files to '/home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/install.log'
+[0.851s] Invoked command in '/home/radwa/Bin_Picking_Cell_Control/ros_ws/src/pick_control' returned '0': PYTHONPATH=/home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pick_control build --build-base /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build install --record /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/install.log --single-version-externally-managed install_data

@@ -1,0 +1,6 @@
+[console_scripts]
+door_node = pick_control.door_node:main
+ebutton_node = pick_control.ebutton_node:main
+scanner_node = pick_control.scanner_node:main
+stacklight_node = pick_control.stacklight_node:main
+

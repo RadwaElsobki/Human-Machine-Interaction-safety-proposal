@@ -1,0 +1,49 @@
+running egg_info
+creating ../../build/pick_control/pick_control.egg-info
+writing ../../build/pick_control/pick_control.egg-info/PKG-INFO
+writing dependency_links to ../../build/pick_control/pick_control.egg-info/dependency_links.txt
+writing entry points to ../../build/pick_control/pick_control.egg-info/entry_points.txt
+writing requirements to ../../build/pick_control/pick_control.egg-info/requires.txt
+writing top-level names to ../../build/pick_control/pick_control.egg-info/top_level.txt
+writing manifest file '../../build/pick_control/pick_control.egg-info/SOURCES.txt'
+reading manifest file '../../build/pick_control/pick_control.egg-info/SOURCES.txt'
+writing manifest file '../../build/pick_control/pick_control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+copying pick_control/scanner_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+copying pick_control/ebutton_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+copying pick_control/stacklight_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+copying pick_control/__init__.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+copying pick_control/door_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control
+running install
+running install_lib
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+copying /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control/scanner_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+copying /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control/ebutton_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+copying /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control/stacklight_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+copying /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control/__init__.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+copying /home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/build/lib/pick_control/door_node.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control
+byte-compiling /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control/scanner_node.py to scanner_node.cpython-310.pyc
+byte-compiling /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control/ebutton_node.py to ebutton_node.cpython-310.pyc
+byte-compiling /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control/stacklight_node.py to stacklight_node.cpython-310.pyc
+byte-compiling /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control/door_node.py to door_node.cpython-310.pyc
+running install_data
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/ament_index
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/ament_index/resource_index
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/ament_index/resource_index/packages
+copying resource/pick_control -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/ament_index/resource_index/packages
+copying package.xml -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/pick_control
+creating /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/pick_control/launch
+copying launch/pick_launch.py -> /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/share/pick_control/launch
+running install_egg_info
+Copying ../../build/pick_control/pick_control.egg-info to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/python3.10/site-packages/pick_control-0.0.0-py3.10.egg-info
+running install_scripts
+Installing door_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+Installing ebutton_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+Installing scanner_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+Installing stacklight_node script to /home/radwa/Bin_Picking_Cell_Control/ros_ws/install/pick_control/lib/pick_control
+writing list of installed files to '/home/radwa/Bin_Picking_Cell_Control/ros_ws/build/pick_control/install.log'

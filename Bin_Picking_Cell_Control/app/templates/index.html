@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Bin Picking HMI</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    #stacklight {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid black;
+      margin-left: 10px;
+      vertical-align: middle;
+    }
+
+    p {
+      margin: 8px 0;
+    }
+  </style>
+  <script>
+    async function refresh() {
+      try {
+        const res = await fetch('/status');
+        const data = await res.json();
+
+        document.getElementById("door").innerText = data.door_closed ? "Closed ✅" : "Open ❌";
+        document.getElementById("emergency").innerText = data.emergency_pressed ? "PRESSED ❌" : "Released ✅";
+        document.getElementById("last_req").innerText = JSON.stringify(data.last_request || {});
+        document.getElementById("last_res").innerText = JSON.stringify(data.last_response || {});
+        document.getElementById("state_label").innerText = data.system_state || "Unknown";
+        document.getElementById("barcode").innerText = data.barcode || "-----";
+
+
+        let color = 'gray';
+        if (data.stack_light === 0) {
+          color = 'green';
+        } else if (data.stack_light === 1) {
+          color = 'yellow';
+        } else if (data.stack_light === -1) {
+          color = 'red';
+        }
+
+        document.getElementById("stacklight").style.background = color;
+
+      } catch (error) {
+        console.error("Error fetching status:", error);
+      }
+    }
+
+    setInterval(refresh, 500);
+  </script>
+</head>
+<body onload="refresh()">
+  <h1>📦 Bin Picking HMI</h1>
+
+  <p><strong>System State:</strong> <span id="state_label">...</span></p>
+  <p><strong>Emergency Button:</strong> <span id="emergency">...</span></p>
+  <p><strong>Door:</strong> <span id="door">...</span></p>
+  <p><strong>Scanned Barcode:</strong> <span id="barcode">-----</span></p>
+
+
+  <p><strong>Stack Light:</strong>
+    <span id="stacklight"></span>
+  </p>
+
+  <p><strong>Last Request:</strong> <span id="last_req">...</span></p>
+  <p><strong>Last Response:</strong> <span id="last_res">...</span></p>
+</body>
+</html>
